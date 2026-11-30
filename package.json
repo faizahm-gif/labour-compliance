@@ -1,0 +1,17 @@
+{
+  "name": "shramsetu",
+  "private": true,
+  "packageManager": "pnpm@10.34.9",
+  "scripts": {
+    "dev": "turbo run dev --filter=@shramsetu/web",
+    "build": "turbo run build --filter=@shramsetu/web",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "check": "pnpm lint && pnpm typecheck && pnpm test",
+    "test": "turbo run test --filter=@shramsetu/contracts"
+  },
+  "devDependencies": {
+    "turbo": "^2.6.1",
+    "typescript": "^5.9.3"
+  }
+}
