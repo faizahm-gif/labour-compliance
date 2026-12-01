@@ -313,3 +313,17 @@ Attendance marked, payslip ready, payment status, dispute updates, bank detail c
 3. Pay through a payout provider, or record and verify only?
 4. Is face matching needed at launch, given consent and cost?
 5. Who conducts practical assessments?
+
+## Agent skills
+
+### Issue tracker
+
+Issues are tracked on GitHub (`faizahm-gif/labour-compliance`) via the `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Five canonical triage labels match the skills vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`). See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context layout: root `GLOSSARY.md` and `docs/adr/` when they exist. See `docs/agents/domain.md`.
